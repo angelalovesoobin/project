@@ -1,0 +1,228 @@
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color: #1c1c1c;
+            padding: 15px 50px;
+        }
+
+        .header-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: gold;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        main {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        h1 {
+            color: gold;
+            margin-bottom: 40px;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: #1c1c1c;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            margin-top: 15px;
+            font-weight: bold;
+            color: gold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 4px;
+            border: none;
+            outline: none;
+        }
+
+        input[type="text"], input[type="email"] {
+            background-color: #222;
+            color: #fff;
+        }
+
+        select {
+            background-color: #222;
+            color: #fff;
+        }
+
+        .submit-button {
+            background-color: gold;
+            color: #111;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 25px;
+            transition: background 0.3s;
+        }
+
+        .submit-button:hover {
+            background-color: #ffdb4d;
+        }
+
+        footer {
+            background-color: #1c1c1c;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #ccc;
+            margin-top: 60px;
+        }
+        /* ===== USER OVERLAY ===== */
+        .user-overlay {
+            position: fixed;
+            top: 90px;
+            left: 20px;
+
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(6px);
+
+            padding: 8px 14px;
+            border-radius: 10px;
+
+            font-size: 14px;
+            z-index: 200;
+
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .user-overlay span {
+            color: gold;
+            font-weight: 500;
+        }
+
+        .user-overlay a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+            transition: color 0.3s;
+        }
+
+        .user-overlay a:hover {
+            color: gold;
+        }
+        /* ===== ФОРМА БРОНИРОВАНИЯ НА ticket.php ===== */
+        #order_form {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: #1c1c1c;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        #order_form:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+        }
+
+        #order_form select,
+        #order_form input[type="number"] {
+            width: 100%;
+            padding: 12px 10px;
+            margin-top: 15px;
+            border-radius: 6px;
+            border: none;
+            outline: none;
+            background-color: #222;
+            color: #fff;
+            font-size: 15px;
+            transition: background 0.3s, box-shadow 0.3s;
+        }
+
+        #order_form select:focus,
+        #order_form input[type="number"]:focus {
+            background-color: #333;
+            box-shadow: 0 0 5px gold;
+        }
+
+        #submit_order_form {
+            background-color: gold;
+            color: #111;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 25px;
+            width: 100%;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        #submit_order_form:hover {
+            background-color: #ffdb4d;
+            transform: translateY(-2px);
+        }
+
+        /* Сообщения об ошибке и успехе */
+        .error, .success {
+            font-size: 16px;
+            font-weight: 500;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .error {
+            color: red;
+        }
+
+        .success {
+            color: limegreen;
+        }

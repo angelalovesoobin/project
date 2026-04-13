@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)http://localhost/myweb/ticket.php -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Покупка билета — CROWN Concert Hall</title>
+    <link rel="stylesheet" href="./fake_ticket_files/style-tic.css">
+
+</head>
+<body>
+
+<header>
+    <div class="header-wrapper">
+        <div class="logo">CROWN</div>
+
+        <nav>
+            <ul>
+                <li><a href="http://localhost/myweb/index.php">Главная</a></li>
+                <li><a href="http://localhost/myweb/afisha.php">Афиша</a></li>
+                <li><a href="http://localhost/myweb/about.html">О нас</a></li>
+                <li><a href="http://localhost/myweb/ticket.php">Бронирование</a></li>
+                <li><a href="http://localhost/myweb/contackts.html">Контакты</a></li>
+                <li><a href="http://localhost/myweb/login.php">Вход</a></li>
+                <script src="./fake_ticket_files/jquery-3.7.1.js.Без названия"></script>
+            </ul>
+        </nav>
+    </div>
+</header>
+<div class="user-overlay">
+            <span>👤 hott</span>
+        <a href="http://localhost/myweb/logout.php">Выйти</a>
+    </div>
+<main>
+    <h1>Покупка билета</h1>
+    
+        <form action="http://localhost/myweb/actions.php?action=order" method="post">
+            <select name="tour_id">
+                <option value="0" selected="">— Выберите концерт —</option><option value="1">Tomorrow X Together</option><option value="2">Bloo</option><option value="3">ENHYPEN</option><option value="4">EXO</option><option value="5">Jay Park</option></select>
+        </p><p>
+            <input type="text" name="tour_date">
+        </p><p>
+            <input type="text" name="tour_seats">
+        </p><p>
+            <button id="submit_order_form" >Оформить заказ</button>
+        </p></form>
+    
+</main>
+
+<footer>
+    <p>© 2025 CROWN Concert Hall | Все права защищены</p>
+</footer>
+
+
+
+</body></html>

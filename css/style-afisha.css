@@ -1,0 +1,256 @@
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color: #1c1c1c;
+            padding: 15px 50px;
+        }
+
+        .header-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: gold;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+
+        .ticket-button {
+            background-color: gold;
+            color: #111;
+            padding: 10px 18px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .ticket-button:hover {
+            background-color: #ffdb4d;
+        }
+
+        main {
+            padding: 60px 10%;
+        }
+
+        h1 {
+            text-align: center;
+            color: gold;
+            margin-bottom: 40px;
+        }
+
+        .concert-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .concert {
+            background-color: #1c1c1c;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .concert img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #222;
+        }
+
+        .concert-content {
+            padding: 20px;
+            flex: 1;
+        }
+
+        .concert-content h3 {
+            color: gold;
+            margin-top: 0;
+        }
+
+        .concert-content p {
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        footer {
+            background-color: #1c1c1c;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        footer a {
+            color: gold;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        /* Картинка */
+        .description img {
+            max-width: 420px;      
+            width: auto;           
+            height: auto;
+
+            display: block;
+            margin: 20px auto;
+
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+        }
+        /* ===== USER OVERLAY ===== */
+        .user-overlay {
+            position: fixed;
+            top: 90px;
+            left: 20px;
+
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(6px);
+
+            padding: 8px 14px;
+            border-radius: 10px;
+
+            font-size: 14px;
+            z-index: 200;
+
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .user-overlay span {
+            color: gold;
+            font-weight: 500;
+        }
+
+        .user-overlay a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+            transition: color 0.3s;
+        }
+
+        .user-overlay a:hover {
+            color: gold;
+        }
+        /* ===== БРОНИРОВАНИЕ ФОРМЫ ===== */
+        .tour-description h3 {
+            color: gold;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        #concert_order_form {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: #1c1c1c;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        #concert_order_form:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+        }
+
+        #concert_order_form label {
+            display: block;
+            text-align: left;
+            margin-top: 20px;
+            font-weight: bold;
+            color: gold;
+            font-size: 16px;
+        }
+
+        #concert_order_form input[type="number"],
+        #concert_order_form select {
+            width: 100%;
+            padding: 12px 10px;
+            margin-top: 8px;
+            border-radius: 6px;
+            border: none;
+            outline: none;
+            background-color: #222;
+            color: #fff;
+            font-size: 15px;
+            transition: background 0.3s, box-shadow 0.3s;
+        }
+
+        #concert_order_form input[type="number"]:focus,
+        #concert_order_form select:focus {
+            background-color: #333;
+            box-shadow: 0 0 5px gold;
+        }
+
+        #concert_order_form button {
+            background-color: gold;
+            color: #111;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 25px;
+            width: 100%;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        #concert_order_form button:hover {
+            background-color: #ffdb4d;
+            transform: translateY(-2px);
+        }
+
+        .order-message {
+            margin-top: 20px;
+            font-size: 16px;
+            font-weight: 500;
+            text-align: center;
+        }
+
+
+                                

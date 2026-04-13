@@ -1,0 +1,124 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #111;
+        color: #fff;
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    header {
+        background-color: #1c1c1c;
+        padding: 15px 50px;
+    }
+
+    .header-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .logo {
+        font-size: 32px;
+        font-weight: bold;
+        letter-spacing: 3px;
+        color: gold;
+        text-transform: uppercase;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    nav a:hover {
+        color: gold;
+    }
+
+    main .content-wrapper {
+        max-width: 1200px;
+        margin: 60px auto;
+        padding: 0 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: gold;
+        margin-bottom: 40px;
+    }
+    .contact-info p {
+        display: flex;
+        gap: 10px;
+    }
+    .contact-info strong {
+        min-width: 120px;
+        color: gold;
+    }
+
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 500px;
+        margin-bottom: 40px;
+    }
+
+    input, textarea {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    input[type="submit"] {
+        background-color: gold;
+        color: #111;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #ffcc00;
+    }
+
+    .map-container {
+        max-width: 1000px;
+        height: 450px;
+        margin: 0 auto;
+        border-radius: 16px;
+        overflow: hidden;          /* КЛЮЧ */
+        box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    }
+
+
+    footer {
+        background-color: #1c1c1c;
+        text-align: center;
+        padding: 30px;
+        font-size: 14px;
+        color: #ccc;
+        margin-top: 60px;
+    }

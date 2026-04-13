@@ -1,0 +1,51 @@
+$(function(){
+    $(`select[name='tour_id']`).val("0");
+    $(`select[name='tour_date']`).hide();
+    $(`input[name='tour_seats']`).hide();
+    $(`button#submit_order_form`).hide();
+    $(`select[name='tour_id']`).on('change', function(){
+    $(`select[name='tour_date']`).hide();
+    $(`input[name='tour_seats']`).hide();
+    $(`button#submit_order_form`).hide();
+
+    let id = parseInt($(this).val());
+    if(id){
+        $.ajax({
+            url: `actions.php?action=get_tour_date&tour_id=${id}`,
+            dataType: 'json',
+            success: function(resp){
+                if(resp.error){
+                    alert(resp.error);
+                }else{
+                    if(resp.length){
+                        $(`select[name='tour_date']`).empty();
+                        resp.forEach(function(date){
+                            $(`select[name='tour_date']`).append(
+                                `<option value="${date}">${date}</option>`
+                            );
+                        });
+                        $(`select[name='tour_date']`).show();
+                        $(`input[name='tour_seats']`).show();
+                        $(`button#submit_order_form`).show();
+                    }else{
+                        alert('Для выбранного концерта даты не запланированы.');
+                    }
+                }
+
+            },
+            error: function(){
+                alert('Ошибка выполнения запроса. Попробуйте позже.');
+            }
+        });
+    }
+    $(`form#order_form`).submit(function(){
+    let seats = $(`input[name='tour_seats']`).val();
+    if(seats > 0){
+        return true;
+    }else{
+        alert('Введите корректное число билетов!');
+        return false;
+    }
+});
+});
+});

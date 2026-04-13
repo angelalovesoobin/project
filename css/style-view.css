@@ -1,0 +1,171 @@
+/* ===== ОБЩИЕ СТИЛИ ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #fff;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #1c1c1c;
+    padding: 15px 50px;
+}
+
+.header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: gold;
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* ===== MAIN SECTION ===== */
+main {
+    padding: 60px 10%;
+}
+
+h1 {
+    color: gold;
+    margin-bottom: 30px;
+}
+
+/* ===== СПИСОК ЗАКАЗОВ ===== */
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-item {
+    background-color: #1c1c1c;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transition: transform 0.2s;
+}
+
+.order-item:hover {
+    transform: scale(1.02);
+}
+
+/* ===== АКТУАЛЬНЫЕ И ПРОШЕДШИЕ ЗАКАЗЫ ===== */
+.order-item.active {
+    border-left: 4px solid gold;
+}
+
+.order-item.past {
+    opacity: 0.6;
+    border-left: 4px solid #555;
+    font-style: italic;
+}
+
+/* ===== ИНФОРМАЦИЯ О ЗАКАЗЕ ===== */
+.order-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.order-info span {
+    font-size: 16px;
+}
+
+/* ===== КНОПКА УДАЛЕНИЯ ===== */
+.delete-btn {
+    background-color: #ff4d4d;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.delete-btn:hover {
+    background-color: #ff1a1a;
+    transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+footer a {
+    color: gold;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* ===== USER OVERLAY ===== */
+.user-overlay {
+    position: fixed;
+    top: 90px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(6px);
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-overlay span {
+    color: gold;
+    font-weight: 500;
+}
+
+.user-overlay a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.user-overlay a:hover {
+    color: gold;
+}

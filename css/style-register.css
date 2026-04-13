@@ -1,0 +1,102 @@
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #0d0d0d;
+        color: #fff;
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    header {
+        background-color: #1c1c1c;
+        padding: 15px 50px;
+    }
+
+    .header-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .logo {
+        font-size: 32px;
+        font-weight: bold;
+        letter-spacing: 3px;
+        color: gold;
+        text-transform: uppercase;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    nav a:hover {
+        color: gold;
+    }
+
+
+    .register-container {
+        background: #1c1c1c;
+        padding: 40px;
+        margin: 60px auto;
+        width: 400px;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(255, 215, 0, 0.25);
+        text-align: center;
+    }
+
+    input {
+        width: 90%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #333;
+        border-radius: 6px;
+        background-color: #222;
+        color: #fff;
+        font-size: 16px;
+    }
+
+    input:focus {
+        border-color: gold;
+    }
+
+    button {
+        width: 90%;
+        padding: 12px;
+        background-color: gold;
+        border: none;
+        color: #111;
+        font-weight: bold;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    button:hover {
+        background-color: #d4af37;
+    }
+
+    .login-btn {
+        display: inline-block;
+        margin-top: 15px;
+        color: gold;
+        text-decoration: none;
+    }

@@ -1,0 +1,7 @@
+Options -Indexes
+<FilesMatch ".(txt)$">
+Require all denied
+</FilesMatch>
+<FilesMatch ".(htm|html)$">
+Require local
+</FilesMatch>
